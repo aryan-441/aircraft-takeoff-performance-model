@@ -6,7 +6,7 @@
 
 **[https://clearedtoapproach.blogspot.com/2026/03/aircraft-takeoff-speed-calculation-python.html](https://clearedtoapproach.blogspot.com/2026/03/aircraft-takeoff-speed-calculation-python.html)**
 
-This interactive Python program estimates aircraft takeoff performance. Despite “VR” in the filename, it does not implement virtual reality; it models an aircraft’s ground roll and plots the results.
+This interactive Python program estimates aircraft takeoff performance.
 
 ## What it calculates
 
